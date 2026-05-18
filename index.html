@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shekhar Kumar Agarwal | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e293b95;
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+        }
+        .logo {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 1.2rem;
+        }
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        .hero {
+            padding: 8rem 2rem 4rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .hero h1 span {
+            color: var(--accent-color);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        .card h3 {
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+        .tag {
+            display: inline-block;
+            background: #0c4a6e;
+            color: var(--accent-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-top: 0.5rem;
+            font-weight: bold;
+        }
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #0f172a;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .contact-btn:hover {
+            background-color: #7dd3fc;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            border-top: 1px solid #334155;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SKA.dev</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="about">
+        <h1>Hi, I'm <span>Shekhar Kumar Agarwal</span></h1>
+        <p>Electronics & Communication Engineering Student specializing in Embedded Systems, VLSI Design, and Network Infrastructure.</p>
+        <a href="#contact" class="contact-btn">Get In Touch</a>
+    </section>
+
+    <main class="container">
+        <section id="skills" style="margin-bottom: 4rem;">
+            <h2>Technical Skills</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Hardware & Chip Design</h3>
+                    <p>Verilog (NClaunch), Cadence (Genus, IMC), LTspice, MATLAB, Eagle CAD</p>
+                    <span class="tag">VLSI</span>
+                </div>
+                <div class="card">
+                    <h3>Embedded Systems</h3>
+                    <p>Embedded C, Python, STM32 Microcontrollers, HAL Drivers, CubeIDE</p>
+                    <span class="tag">Firmware</span>
+                </div>
+                <div class="card">
+                    <h3>Networking & Web</h3>
+                    <p>TCP/IP, VLAN, Optical Fiber Communication, HTML, CSS, PHP, SQL</p>
+                    <span class="tag">Infrastructure</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Experience & Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>CSIR-CIMFR (Govt. of India)</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem;">Research Internship | 2025</p>
+                    <p>Collaborated on a web-based booking and resource management system, exploring database interactions and frontend-backend integration.</p>
+                </div>
+                <div class="card">
+                    <h3>Campus Area Network (CAN)</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem;">Infrastructure Project</p>
+                    <p>Studied and mapped enterprise-level networks, server rooms, VLANs, network security, and optical fiber communications.</p>
+                </div>
+                <div class="card">
+                    <h3>PCB Design Achievement</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem;">World Skills Competition | 2024</p>
+                    <p>State-level qualifier in electronics and circuit board design configurations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="margin-top: 4rem; text-align: center;">
+            <h2>Let's Connect</h2>
+            <p style="margin-bottom: 1.5rem;">I am actively looking for opportunities in VLSI, Embedded Systems, and hardware validation.</p>
+            <p><strong>Email:</strong> ska265254@gmail.com</p>
+            <p style="margin-top: 0.5rem;"><strong>University:</strong> C.V. Raman Global University</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shekhar Kumar Agarwal. Built with GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
